@@ -38,11 +38,11 @@ dependencies:
   json_serializable: ^6.13.0
   json_annotation: ^4.11.0
   build_runner: ^2.12.2
-  flutter_bloc: ^9.2.0
   injectable: ^2.7.1+4
   injectable_generator: ^2.12.1
   get_it: ^9.2.1
   dartz: ^0.10.1
+  flutter_bloc: ^9.1.1
 
 dev_dependencies:
   flutter_test:
